@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b64e275b.css",
+    "main.js": "/static/js/main.30bd4178.js",
+    "static/media/cisco-logo.png": "/static/media/cisco-logo.cd91311c75db93afc8af.png",
+    "static/media/profile.jpg": "/static/media/profile.5cedd695cd0a9f04aa7a.jpg",
+    "static/media/ibm-logo.png": "/static/media/ibm-logo.fb8b7a3f2b56a5aa795e.png",
+    "index.html": "/index.html",
+    "main.b64e275b.css.map": "/static/css/main.b64e275b.css.map",
+    "main.30bd4178.js.map": "/static/js/main.30bd4178.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b64e275b.css",
+    "static/js/main.30bd4178.js"
+  ]
+}
